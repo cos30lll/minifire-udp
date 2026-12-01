@@ -1,4 +1,4 @@
-# MiniFire UDP
+# MiniFire UDP [ECAPI 中转站](https://ecmod.zhake.win)的许愿编程生成
 
 《迷你枪战精英》Android 版的 UDP 子追与协议研究项目，包含 Android 工具、Root 后端和离线分析脚本。通过 NFQUEUE 处理游戏的 IPv4 UDP 流量，识别玩家状态并编辑可靠流中的命中报告。
 
