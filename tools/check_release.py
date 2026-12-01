@@ -9,6 +9,7 @@ def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def files():
     return sorted(p for p in ROOT.rglob('*') if p.is_file() and not any(x in IGNORED for x in p.relative_to(ROOT).parts) and p.name!='SOURCE_MANIFEST.json')
 def main():
+    sys.stdout.reconfigure(encoding='utf-8')
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--refresh-manifest',action='store_true',help='仅在人工审核diff后显式更新清单，不解除原业务基线要求');args=parser.parse_args()
     selected=files();errors=[];warnings=[]
     baseline=json.loads((ROOT/'SOURCE_BASELINE.json').read_text(encoding='utf-8'))

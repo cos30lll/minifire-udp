@@ -5,7 +5,7 @@
   },
   ".github/workflows/source-check.yml": {
     "bytes": 441,
-    "sha256": "2aef9e592166bffd13e8f719c2cb0fa2cba3467cb0a9b7b59f4fc91adc9df47b"
+    "sha256": "2ddcd520643c21aea41957b144b31db6870fce5c1841459bdac07f3fb6db421f"
   },
   ".gitignore": {
     "bytes": 615,
@@ -208,7 +208,7 @@
     "sha256": "7f94a6ef5d49f154d7d1846b8e615c02b384031d678470efaf49b4b07727243e"
   },
   "tools/check_release.py": {
-    "bytes": 3205,
-    "sha256": "87bcd06d699c2b528dd6c7fc14eaae74419f32adc83403991255e8c9bceeee33"
+    "bytes": 3250,
+    "sha256": "eaf572153a832c0a37ec65bdc8953dcba3f98908aeb919e0b5e414ae058eb57f"
   }
 }
