@@ -1,0 +1,12 @@
+{
+  "gun-catalog.tsv": {
+    "bytes": 235905,
+    "sha256": "f9505cd708ad984837e9cdcd9a784639f6b7fecd559ee022a0c3277cea74befa",
+    "source": "固定游戏 APK 派生配置；构建时自行提供，未随仓库分发"
+  },
+  "weapon-parts.tsv": {
+    "bytes": 6131,
+    "sha256": "7bc34481a2ccb05420e4222b3c21dfcaf03217ea011e8d75c3111b8afe27d902",
+    "source": "固定游戏 APK 派生配置；构建时自行提供，未随仓库分发"
+  }
+}

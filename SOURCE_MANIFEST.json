@@ -1,0 +1,214 @@
+{
+  ".gitattributes": {
+    "bytes": 19,
+    "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+  },
+  ".github/workflows/source-check.yml": {
+    "bytes": 441,
+    "sha256": "2aef9e592166bffd13e8f719c2cb0fa2cba3467cb0a9b7b59f4fc91adc9df47b"
+  },
+  ".gitignore": {
+    "bytes": 615,
+    "sha256": "e00ba1815d3c727cf2311145601540aea74650324e6745f0a0cd4e1851150af1"
+  },
+  "app/src/main/AndroidManifest.xml": {
+    "bytes": 1572,
+    "sha256": "e7f13b4f09a981d98a254e82cf8943bc0cc0d8ee0eda9cbae046833b0b9144da"
+  },
+  "app/src/main/java/local/minifire/root/AceRequestEditor.java": {
+    "bytes": 2069,
+    "sha256": "d31cb98227d0489b9ead3c0403d113860a534f343a2f6b6415941344151707ec"
+  },
+  "app/src/main/java/local/minifire/root/ColdStartState.java": {
+    "bytes": 11892,
+    "sha256": "8b17a2be3df3282ca83f3b66d3dd29a13072659a20c870ecada8a1eaff319f6b"
+  },
+  "app/src/main/java/local/minifire/root/DamageCodec.java": {
+    "bytes": 13580,
+    "sha256": "0d5a860761460f9569d2e3107f255bc88da37475a767a2a2b82039fb1e015eef"
+  },
+  "app/src/main/java/local/minifire/root/Data2Codec.java": {
+    "bytes": 967,
+    "sha256": "eecf7696bd8dea9b83c8d929b2664a0b4606bdcabe3de92337ffc2daaaa5e4d2"
+  },
+  "app/src/main/java/local/minifire/root/GunCatalog.java": {
+    "bytes": 2652,
+    "sha256": "167bd5c67390f7783167cd5c8c9f3773cd1936acc9fef1eaf978ab8cf1d0e72b"
+  },
+  "app/src/main/java/local/minifire/root/HitEngine.java": {
+    "bytes": 23315,
+    "sha256": "f65bc3a7cfa21c30ce5dc316422cad9b00f1539cd66ff082b7cf8357030a0860"
+  },
+  "app/src/main/java/local/minifire/root/InboundRequestStream.java": {
+    "bytes": 7347,
+    "sha256": "7b3c34966ca009a6b279ad0ce76a60aa669a0c3299903d7cfdcfcb308b25717f"
+  },
+  "app/src/main/java/local/minifire/root/MainActivity.java": {
+    "bytes": 7060,
+    "sha256": "a75c0c089d05f4a4110a27e43cbfcc1e28fabb81c78381d20e1d9e7cc2d3b772"
+  },
+  "app/src/main/java/local/minifire/root/PacketEngine.java": {
+    "bytes": 7229,
+    "sha256": "7f9e99c65e1a5f8ded022869c1ec6d42faed4e79af62d956099fbf466877c6e6"
+  },
+  "app/src/main/java/local/minifire/root/PlayerRoster.java": {
+    "bytes": 20004,
+    "sha256": "56886a0f3ad948edc3a0cd34164a1e44e9d90ac2fac34da346465a92e7408663"
+  },
+  "app/src/main/java/local/minifire/root/ReliableEditor.java": {
+    "bytes": 9292,
+    "sha256": "777010761f190abe56f769db9580ff25e72325df316c7081a9a83404a73969fc"
+  },
+  "app/src/main/java/local/minifire/root/ReliableObserver.java": {
+    "bytes": 2830,
+    "sha256": "a68442381e0d12ad2bf151024bf9ad7a36e86bc899ff72e9ac883767759ac964"
+  },
+  "app/src/main/java/local/minifire/root/RootService.java": {
+    "bytes": 14027,
+    "sha256": "efa2e8923b9ac0aa83132e4ed30361ba2323aac9955113894bc2b02f1251d387"
+  },
+  "app/src/main/java/local/minifire/root/RosterDeltaReader.java": {
+    "bytes": 6132,
+    "sha256": "a245030b958e79125a9caf0a77ee8bfc8e45ed9eeb806c8bf5a1a3c07258b234"
+  },
+  "app/src/main/java/local/minifire/root/ServerDamageTrace.java": {
+    "bytes": 4260,
+    "sha256": "c428100f182120798942170ae6d6db7bc238658e403f388c6785df1b164f78b5"
+  },
+  "app/src/main/java/local/minifire/root/UtpCodec.java": {
+    "bytes": 19841,
+    "sha256": "71b1619f6113062e229803e78ca9ab6dc714d6e5d108b47d85368568b822cd31"
+  },
+  "app/src/main/java/local/minifire/root/WeaponParts.java": {
+    "bytes": 4035,
+    "sha256": "814faa159c3d2f3e6dfe5621296091f22818419465192e813fd8f3abd6a7da74"
+  },
+  "CATALOG_INPUTS.json": {
+    "bytes": 446,
+    "sha256": "426de5e41910cd3d84248e4aef057cdbcd4338de189334247514f655feb02b3b"
+  },
+  "docs/ARCHITECTURE.md": {
+    "bytes": 5631,
+    "sha256": "d97803e22ecdac59f95719115cfcdccd7c292ef68d83847d20d9b4b0689fd9bd"
+  },
+  "docs/BUILD.md": {
+    "bytes": 4493,
+    "sha256": "1b5d8e504bf6360958ced9b9dd5bb05dc758fb905ffdcb009268cb0d0bedae71"
+  },
+  "docs/PROTOCOL.md": {
+    "bytes": 9295,
+    "sha256": "55e94f63de2daa574d5134015b12469fd99fff9816b616cfa3a7f2c173be69d5"
+  },
+  "docs/VALIDATION.md": {
+    "bytes": 2386,
+    "sha256": "195be749b01aa4e4e3e2f05340f0418d74bc17dd99cd012c3b8d33e081ddb608"
+  },
+  "LICENSE": {
+    "bytes": 34674,
+    "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+  },
+  "native/RootUdp.c": {
+    "bytes": 19979,
+    "sha256": "2d845fd47692316324ff2df2aeb9074e586323d9d57c7e3789bf89c25789a0b9"
+  },
+  "README.md": {
+    "bytes": 1465,
+    "sha256": "36614bd8e3b2c44bff5dd5e17c67e2651b287db797f3aab478ffce8c446a6dac"
+  },
+  "research/workspace/协议分析/脚本/CorrelateDamageReadOnly.py": {
+    "bytes": 4789,
+    "sha256": "297b36d0a458b899be4dd72e637004d664e5cce4a88f1516e10297879c431425"
+  },
+  "research/workspace/协议分析/脚本/DecodeDamageReadOnly.py": {
+    "bytes": 7502,
+    "sha256": "2bde3a090af282ce0034d6beac36c482fe93095f51e4ddb098f4d76e953206d4"
+  },
+  "research/workspace/协议分析/脚本/Disasm.py": {
+    "bytes": 4964,
+    "sha256": "d0ba908ce019b0bb37d25387d58488e69aff397a172083911e0a1d313028d449"
+  },
+  "research/workspace/协议分析/脚本/DumpNative.py": {
+    "bytes": 1656,
+    "sha256": "5a8200961ddfd2d1ebd63929732f4788ff5daf15120a1829d7df98c688a59cef"
+  },
+  "research/workspace/协议分析/脚本/ExtractPartsConfig.py": {
+    "bytes": 1250,
+    "sha256": "5f7405b795894b9b7889b0fbfbf57a0e0856eaf3bc387de72818c19d302b25bc"
+  },
+  "research/workspace/协议分析/脚本/ExtractWeaponConfig.py": {
+    "bytes": 6404,
+    "sha256": "446be582f460eb6b2088483077f89cbbd4af5e0b3300879b86cc7833a695201c"
+  },
+  "research/workspace/协议分析/脚本/ProtocolOffline.py": {
+    "bytes": 9314,
+    "sha256": "2690b8288c7394b788412524f185a7802c7acf31c59ac76bc37d65f1d1a9f3b3"
+  },
+  "research/workspace/抓包/脚本/AnalyzePcap.py": {
+    "bytes": 5949,
+    "sha256": "02f4a86307abaaf3625d5d80c1a8d8f59e9a28a0f054d8087d014d1324dade6e"
+  },
+  "research/workspace/抓包/脚本/DecodeBattle.py": {
+    "bytes": 9231,
+    "sha256": "762a6189eb913c9a6011cf126454bcab56d41a8e57e01b18f42dd1ba714aabc3"
+  },
+  "research/workspace/抓包/脚本/ExportBullet.py": {
+    "bytes": 3767,
+    "sha256": "a42ad2930fc0337ed31421390bee2ac7348bd8e2b6158acc8cb28781a3ee0b03"
+  },
+  "research/workspace/抓包/脚本/ExportUdpPcap.py": {
+    "bytes": 1549,
+    "sha256": "effbadb33616db19ea175d823ae912ccb0a35f8209f0c10622ba665abed8710f"
+  },
+  "research/workspace/日志/GenericBlockMap.json": {
+    "bytes": 802,
+    "sha256": "37723346fafc8379cb16d5f30a7f2518dfe992bcf8a3ac9e7bf57c08ff7d3bdf"
+  },
+  "research/workspace/脚本/FindGenericBlocks.py": {
+    "bytes": 1223,
+    "sha256": "139b5679e5a86fb5ff36573a9b4f60910ffee06d3b4cb67037f17dc397cfc3d1"
+  },
+  "research/workspace/脚本/FindMetadataRefs.py": {
+    "bytes": 1499,
+    "sha256": "e1e65d648d28bdc9700915302c9b4341796de3f4dfd400ba9ef8d2c458bc0fbc"
+  },
+  "research/workspace/脚本/PackageSdk.py": {
+    "bytes": 1636,
+    "sha256": "72df3ee181336b94692603e5f7262a77ab4f610c3e736c09793887fe2ddb9bcc"
+  },
+  "research/workspace/脚本/PrepareElf.py": {
+    "bytes": 3015,
+    "sha256": "7fcf62816977475c70d5352bc319f55c6ad4b85eb0bd104ab9f934ef6041a228"
+  },
+  "research/workspace/脚本/RecoverMetadata.py": {
+    "bytes": 2386,
+    "sha256": "070495a1018605a7839306218455292f0d32439d1764d0d07fbd1bdd5e136399"
+  },
+  "research/workspace/脚本/VerifySdk.py": {
+    "bytes": 5277,
+    "sha256": "77fe57cc5efd3d6227b82199f38f9f6563cc1b521febffb0c1a23958ec8baa86"
+  },
+  "research/workspace/脚本/重新导出.sh": {
+    "bytes": 1123,
+    "sha256": "2498364fca2fcb619bbf497268ffede8fa0698fd7d609633a7236ff365d9ec7e"
+  },
+  "SOURCE_BASELINE.json": {
+    "bytes": 6178,
+    "sha256": "4ae29b8035ba2614240c5ecf58831f0ec3c0e71648cb3196e7534d07562f6c0a"
+  },
+  "THIRD_PARTY.md": {
+    "bytes": 1469,
+    "sha256": "45ad3cb43a37804ed87bd17f357a8a2d4f9f7c5b9018a8e19f4d8d4b607ccc32"
+  },
+  "tools/build_android.py": {
+    "bytes": 6794,
+    "sha256": "4ae9aacf237d4fc7c2a1e675ebcbc715aa715200b00dcf3e7009155fecfe14c0"
+  },
+  "tools/build_catalog.py": {
+    "bytes": 2954,
+    "sha256": "7f94a6ef5d49f154d7d1846b8e615c02b384031d678470efaf49b4b07727243e"
+  },
+  "tools/check_release.py": {
+    "bytes": 3205,
+    "sha256": "87bcd06d699c2b528dd6c7fc14eaae74419f32adc83403991255e8c9bceeee33"
+  }
+}

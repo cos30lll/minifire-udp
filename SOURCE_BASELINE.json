@@ -1,0 +1,123 @@
+{
+  "version": "0.15-list-state",
+  "version_code": 15,
+  "java_source_files": 17,
+  "original_apk_sha256": "a0434bed33dd4b6b56c188afe49f6254eaa26dc3872e2cd74737b1a0060c8a49",
+  "original_apk_bytes": 393820,
+  "source_mapping": [
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/AceRequestEditor.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/AceRequestEditor.java",
+      "sha256": "d31cb98227d0489b9ead3c0403d113860a534f343a2f6b6415941344151707ec"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/ColdStartState.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/ColdStartState.java",
+      "sha256": "8b17a2be3df3282ca83f3b66d3dd29a13072659a20c870ecada8a1eaff319f6b"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/DamageCodec.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/DamageCodec.java",
+      "sha256": "0d5a860761460f9569d2e3107f255bc88da37475a767a2a2b82039fb1e015eef"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/Data2Codec.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/Data2Codec.java",
+      "sha256": "eecf7696bd8dea9b83c8d929b2664a0b4606bdcabe3de92337ffc2daaaa5e4d2"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/GunCatalog.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/GunCatalog.java",
+      "sha256": "167bd5c67390f7783167cd5c8c9f3773cd1936acc9fef1eaf978ab8cf1d0e72b"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/HitEngine.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/HitEngine.java",
+      "sha256": "f65bc3a7cfa21c30ce5dc316422cad9b00f1539cd66ff082b7cf8357030a0860"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/InboundRequestStream.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/InboundRequestStream.java",
+      "sha256": "7b3c34966ca009a6b279ad0ce76a60aa669a0c3299903d7cfdcfcb308b25717f"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/MainActivity.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/MainActivity.java",
+      "sha256": "a75c0c089d05f4a4110a27e43cbfcc1e28fabb81c78381d20e1d9e7cc2d3b772"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/PacketEngine.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/PacketEngine.java",
+      "sha256": "7f9e99c65e1a5f8ded022869c1ec6d42faed4e79af62d956099fbf466877c6e6"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/PlayerRoster.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/PlayerRoster.java",
+      "sha256": "56886a0f3ad948edc3a0cd34164a1e44e9d90ac2fac34da346465a92e7408663"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/ReliableEditor.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/ReliableEditor.java",
+      "sha256": "777010761f190abe56f769db9580ff25e72325df316c7081a9a83404a73969fc"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/ReliableObserver.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/ReliableObserver.java",
+      "sha256": "a68442381e0d12ad2bf151024bf9ad7a36e86bc899ff72e9ac883767759ac964"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/RootService.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/RootService.java",
+      "sha256": "efa2e8923b9ac0aa83132e4ed30361ba2323aac9955113894bc2b02f1251d387"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/RosterDeltaReader.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/RosterDeltaReader.java",
+      "sha256": "a245030b958e79125a9caf0a77ee8bfc8e45ed9eeb806c8bf5a1a3c07258b234"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/ServerDamageTrace.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/ServerDamageTrace.java",
+      "sha256": "c428100f182120798942170ae6d6db7bc238658e403f388c6785df1b164f78b5"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/UtpCodec.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/UtpCodec.java",
+      "sha256": "71b1619f6113062e229803e78ca9ab6dc714d6e5d108b47d85368568b822cd31"
+    },
+    {
+      "original": "源码/app/src/main/java/local/minifire/root/WeaponParts.java",
+      "packaged": "repo/app/src/main/java/local/minifire/root/WeaponParts.java",
+      "sha256": "814faa159c3d2f3e6dfe5621296091f22818419465192e813fd8f3abd6a7da74"
+    },
+    {
+      "original": "源码/app/src/main/AndroidManifest.xml",
+      "packaged": "repo/app/src/main/AndroidManifest.xml",
+      "sha256": "e7f13b4f09a981d98a254e82cf8943bc0cc0d8ee0eda9cbae046833b0b9144da"
+    },
+    {
+      "original": "源码/native/RootUdp.c",
+      "packaged": "repo/native/RootUdp.c",
+      "sha256": "2d845fd47692316324ff2df2aeb9074e586323d9d57c7e3789bf89c25789a0b9"
+    },
+    {
+      "original": "源码/app/src/main/assets/mf_root_udp",
+      "packaged": "release-assets/mf_root_udp-v0.15-arm64",
+      "sha256": "a7258948f307a7e5aea924d1df8773693be5832a5466a11673c047b417725662"
+    },
+    {
+      "original": "源码/app/src/main/assets/gun-catalog.tsv",
+      "packaged": "local-inputs/catalog/gun-catalog.tsv",
+      "sha256": "f9505cd708ad984837e9cdcd9a784639f6b7fecd559ee022a0c3277cea74befa"
+    },
+    {
+      "original": "源码/app/src/main/assets/weapon-parts.tsv",
+      "packaged": "local-inputs/catalog/weapon-parts.tsv",
+      "sha256": "7bc34481a2ccb05420e4222b3c21dfcaf03217ea011e8d75c3111b8afe27d902"
+    }
+  ],
+  "policy": "业务源码逐字复制；仅新增电脑构建、文档和发布工具，不回退v0.6、不混入v0.13逐枪诊断版",
+  "runtime_status": "v0.15 已完成实机验收，项目所有者于 2026-12-01 确认",
+  "game_so_sha256": "1579ca86f1e15215e9a78ef154454d80ced27c7f69bf8fa8bfc569855711e77c",
+  "metadata_sha256": "c08d9e91274e3b543876c519618667916e3f5186e7fe7f9d25aca99de26a5e6f"
+}
